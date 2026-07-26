@@ -1,0 +1,25 @@
+{
+  "name": "visual-plan",
+  "owner": {
+    "name": "Nicholas Salgueiro",
+    "email": "nickmaglowsch@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the visual-plan plugin for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "visual-plan",
+      "source": "./",
+      "description": "Turn an existing plan into a screen-shareable HTML decision page with editable Excalidraw diagrams, side-by-side options and open questions. The meeting's decisions — and the redrawn diagram — export back as JSON for the implementer.",
+      "version": "1.0.0",
+      "category": "Productivity",
+      "tags": ["planning", "diagrams", "excalidraw", "mermaid", "meetings", "architecture"],
+      "author": {
+        "name": "Nicholas Salgueiro",
+        "email": "nickmaglowsch@users.noreply.github.com"
+      }
+    }
+  ]
+}

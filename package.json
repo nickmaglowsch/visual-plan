@@ -1,0 +1,26 @@
+{
+  "name": "visual-plan-skill",
+  "version": "1.0.0",
+  "description": "Turn a plan into a screen-shareable HTML decision page with editable Excalidraw diagrams. Agent skill, installable into Claude Code or any markdown-skill agent.",
+  "type": "module",
+  "bin": {
+    "visual-plan-skill": "bin/install.mjs"
+  },
+  "files": [
+    "bin",
+    "skills"
+  ],
+  "keywords": [
+    "claude-code",
+    "agent-skill",
+    "excalidraw",
+    "mermaid",
+    "planning",
+    "decision-record"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nickmaglowsch/visual-plan.git"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "visual-plan",
+  "displayName": "Visual Plan",
+  "version": "1.0.0",
+  "description": "Turn an existing plan into a screen-shareable HTML decision page with editable Excalidraw diagrams. Decisions and redrawn diagrams export back as JSON for the implementer.",
+  "author": {
+    "name": "Nicholas Salgueiro",
+    "email": "nickmaglowsch@users.noreply.github.com",
+    "url": "https://github.com/nickmaglowsch"
+  },
+  "homepage": "https://github.com/nickmaglowsch/visual-plan",
+  "repository": "https://github.com/nickmaglowsch/visual-plan",
+  "license": "MIT",
+  "keywords": ["planning", "diagrams", "excalidraw", "mermaid", "decision-record", "meetings", "architecture"]
+}
